@@ -1,5 +1,6 @@
-body {
+body>< {
   font-family: Arial, sans-serif;
   margin: 2rem;
   <p style="background-color:tomato;">This is a paragraph.</p>
 }
+</body>
